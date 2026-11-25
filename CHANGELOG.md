@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.2.2 — 2026-11-25
+
+### Changed
+- Lower the runtime library and `example` Dart minimum from `^3.13.1` to `^3.12.0`
+  so apps on Flutter 3.44.x (Dart 3.12.x) can depend on it. Dependency constraints
+  of the runtime library are unchanged; dev dependency `build_runner` is relaxed
+  from `^2.16.1` to `^2.15.1` because Flutter 3.44 pins `meta 1.18.0`.
+
+### Verification and limits (Flutter 3.44.2 / Dart 3.12.2, macOS arm64)
+- `flutter pub get`: resolves. `flutter analyze` on `lib/` and `test/`: no issues.
+  `flutter test`: 26 passed.
+- `example`: analyzes clean and its smoke test passes **after deleting
+  `example/pubspec.lock`** (the committed lock pins `material_ui 1.3.0` /
+  `cupertino_ui 1.1.0`, which do not compile against `meta 1.18.0`).
+- **Not verified on 3.12:** `example` code generation (a fresh resolve picks a
+  `go_router_builder` that does not compile against `analyzer 13.0.0`; the committed
+  generated files are used instead) and the whole `packages/antsf_flutter_starter_cli`
+  package (its `sdk: ^3.13.1` is unchanged).
+- `dart format` at 3.12 reformats `lib/src/router/router_error_screen.dart`
+  (formatter differences); left as committed.
+
 ## 0.2.1 — 2026-10-16
 
 This delivery adds the separate `antsf_flutter_starter_cli` package at version

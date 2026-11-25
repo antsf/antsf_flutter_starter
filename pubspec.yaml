@@ -5,7 +5,7 @@ description: >-
   helpers. Depends on flutter_corekit for the underlying network/storage/
   theme primitives; this package adds the navigation + state-management
   opinions that flutter_corekit deliberately stays agnostic about.
-version: 0.2.1
+version: 0.2.2
 homepage: https://github.com/antsf/antsf_flutter_starter
 repository: https://github.com/antsf/antsf_flutter_starter
 issue_tracker: https://github.com/antsf/antsf_flutter_starter/issues
@@ -15,7 +15,7 @@ issue_tracker: https://github.com/antsf/antsf_flutter_starter/issues
 publish_to: "none"
 
 environment:
-  sdk: ^3.13.1
+  sdk: ^3.12.0
   flutter: ">=3.32.5"
 
 dependencies:
@@ -33,7 +33,7 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
-  build_runner: ^2.16.1
+  build_runner: ^2.15.1
   riverpod_generator: ^4.0.9
   go_router_builder: ^4.1.1
 

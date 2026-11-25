@@ -127,7 +127,10 @@ notifier, not the router.
 
 ## Install from GitHub (OMS/PH app)
 
-Requires Dart **3.13.1 or newer below 4.0.0** and a compatible Flutter SDK.
+Requires Dart **3.12.0 or newer below 4.0.0** and a compatible Flutter SDK.
+The runtime library is verified on Flutter 3.44.2 / Dart 3.12.2 (analyzer clean, 26 tests)
+and on Flutter 3.47.1 / Dart 3.13.1. The CLI package and the example's code generation are
+only verified on 3.13.1; see the changelog for the 3.12 limits.
 This repository is private: your local Git/SSH identity and CI must have access.
 Do not place credentials in a pubspec or URL.
 
