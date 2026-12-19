@@ -1,16 +1,16 @@
 # antsf_flutter_starter
 
 Opinionated app-starter building blocks for antsf Flutter projects —
-specifically the pieces that `flutter_corekit` deliberately does NOT own:
+specifically the pieces that `antsf_flutter_corekit` deliberately does NOT own:
 navigation guards and Riverpod wiring for `go_router`.
 
-## Why a separate package (not inside `flutter_corekit`)
+## Why a separate package (not inside `antsf_flutter_corekit`)
 
-`flutter_corekit` is a state-management-agnostic toolkit (network, storage,
+`antsf_flutter_corekit` is a state-management-agnostic toolkit (network, storage,
 theme, extensions). Adding `go_router`/Riverpod as hard dependencies there
 would turn it into an opinionated framework and force that choice on every
 consumer, even ones that don't want it. This package sits one layer up:
-depends on `flutter_corekit`, adds the "how we build an app" opinions
+depends on `antsf_flutter_corekit`, adds the "how we build an app" opinions
 (auth-gated routing, Riverpod-driven `refreshListenable`), and is meant to
 be pulled in — or copied as a starting point — per new project, not treated
 as an unconditional dependency of every Flutter app.
@@ -29,11 +29,11 @@ as an unconditional dependency of every Flutter app.
 - `RouterErrorScreen` (`lib/src/router/router_error_screen.dart`) — generic
   "route not found" screen for `GoRouter.errorBuilder`.
 
-`antsf_flutter_starter.dart` also re-exports `flutter_corekit`, `go_router`,
+`antsf_flutter_starter.dart` also re-exports `antsf_flutter_corekit`, `go_router`,
 `flutter_riverpod`, and `riverpod_annotation` — every package this library
 actually depends on — so consuming apps can
 `import 'package:antsf_flutter_starter/antsf_flutter_starter.dart';` alone
-and get the full stack (network/storage/theme via flutter_corekit, plus
+and get the full stack (network/storage/theme via antsf_flutter_corekit, plus
 routing and state management) used by the patterns below, without
 separately importing each dependency.
 
