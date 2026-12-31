@@ -104,7 +104,7 @@ void main() {
       expect(files['lib/core/config/app_config.dart'], contains('"/open"'));
       expect(files['lib/app.dart'], contains('AppTheme.defaultLightTheme'));
       expect(files['lib/app.dart'], contains('AppTheme.defaultDarkTheme'));
-      expect(files['lib/app.dart'], contains('ScreenUtilWrapper'));
+      expect(files['lib/app.dart'], isNot(contains('ScreenUtil')));
       expect(files['lib/app.dart'], isNot(contains('kDebugMode')));
       expect(files['test/app_widget_test.dart'], contains('testWidgets('));
       expect(

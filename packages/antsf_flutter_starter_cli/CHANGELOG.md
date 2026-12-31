@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+- New apps use the starter revision built on `antsf_flutter_corekit` 5.0.0, and
+  the generated `lib/app.dart` no longer wraps the app in `ScreenUtilWrapper`.
+  Existing apps are not modified by `sync`.
+
 ## 0.1.0 — 2026-10-16 (bundled with source release v0.2.1)
 
 Initial source delivery in [PR #6](https://github.com/antsf/antsf_flutter_starter/pull/6),
