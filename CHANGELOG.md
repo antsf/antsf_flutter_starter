@@ -8,11 +8,9 @@
   `antsf_flutter_starter.dart` need no import changes. Apps that also depend on
   `flutter_corekit` directly must switch to the new name, or they will have two
   copies of the same classes.
-- **Breaking:** corekit 5 no longer includes `flutter_screenutil`. The barrel no
-  longer exports `.w`/`.h`/`.sp`/`.r`, sizes are plain logical pixels, and
-  `ScreenUtilWrapper` is a deprecated no-op. Remove the wrapper and replace
-  `16.w` with `16`; to keep the extensions, add `flutter_screenutil` and your own
-  `ScreenUtilInit` to the app.
+- corekit 5 removes `flutter_screenutil`: `.w`/`.h`/`.sp`/`.r` and `ScreenUtilInit`
+  are no longer re-exported here, sizes are plain logical pixels, and
+  `ScreenUtilWrapper` is deprecated (it only returns its child).
 
 ## 0.2.1 — 2026-10-16
 

@@ -153,10 +153,10 @@ source. Pin the full starter commit SHA from the PR for reproducible apps and
 commit the application's `pubspec.lock`. Use `v0.2.1` only after approved merge
 and actual tag creation; a version bump alone does not create that ref.
 
-Starter depends on `antsf_flutter_corekit: ^5.0.0` from pub.dev. You need no
-local package checkout, path dependency or `dependency_overrides`. Import the
-starter barrel to use the re-exported corekit APIs. If your app imports corekit
-directly, declare it as a direct dependency with the same constraint.
+Starter depends on `antsf_flutter_corekit: ^5.0.0` from pub.dev. You need no local
+package checkout, path dependency or `dependency_overrides`. Import the starter
+barrel to use the re-exported corekit APIs. If your app imports corekit directly,
+add `antsf_flutter_corekit: ^5.0.0` as a direct dependency.
 
 ```sh
 flutter pub get

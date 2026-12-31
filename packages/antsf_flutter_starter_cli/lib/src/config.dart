@@ -28,7 +28,7 @@ class ProjectConfig {
             {
               'git': {
                 'url': 'https://github.com/antsf/antsf_flutter_starter.git',
-                'ref': '50db37581373d39f06b84cf22fddca7289c91005',
+                'ref': '80157153091349173edccef6d7e0d30f9a352c01',
               },
             },
       },
