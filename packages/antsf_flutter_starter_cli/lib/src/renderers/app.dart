@@ -126,7 +126,9 @@ import 'core/router/routes.dart';
 class FlavorApp extends StatelessWidget {
   const FlavorApp({super.key});
 
+  // A no-op since corekit 5, but the default starter pin still needs it.
   @override
+  // ignore: deprecated_member_use
   Widget build(BuildContext context) => const ScreenUtilWrapper(
     child: _ThemedApp(),
   );
