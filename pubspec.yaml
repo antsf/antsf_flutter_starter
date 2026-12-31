@@ -19,7 +19,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  antsf_flutter_corekit: ^4.0.0
+  antsf_flutter_corekit: ^5.0.0
   go_router: ^18.0.1
   flutter_riverpod: ^3.4.3
   riverpod_annotation: ^4.0.7
