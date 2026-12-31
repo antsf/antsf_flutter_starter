@@ -3,11 +3,14 @@
 ## Unreleased
 
 ### Changed
-- Depend on `antsf_flutter_corekit: ^4.0.0` from pub.dev instead of a pinned
+- Depend on `antsf_flutter_corekit: ^5.0.0` from pub.dev instead of a pinned
   `flutter_corekit` git commit (3.1.1). Apps that import only
   `antsf_flutter_starter.dart` need no import changes. Apps that also depend on
   `flutter_corekit` directly must switch to the new name, or they will have two
   copies of the same classes.
+- corekit 5 removes `flutter_screenutil`: `.w`/`.h`/`.sp`/`.r` and `ScreenUtilInit`
+  are no longer re-exported here, sizes are plain logical pixels, and
+  `ScreenUtilWrapper` is deprecated (it only returns its child).
 
 ## 0.2.1 — 2026-10-16
 

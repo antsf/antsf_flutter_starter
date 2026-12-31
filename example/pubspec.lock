@@ -29,10 +29,10 @@ packages:
     dependency: transitive
     description:
       name: antsf_flutter_corekit
-      sha256: d0610650d1ac9f1bd9a96321b2a7405416b73245f0a9e0682aaa5b5288e126a0
+      sha256: "2b68a5a0a31d31cdd1771ce46393e68aa030e7cf38edd5fc86edaf9411a5bf20"
       url: "https://pub.dev"
     source: hosted
-    version: "4.0.0"
+    version: "5.0.0"
   antsf_flutter_starter:
     dependency: "direct main"
     description:
@@ -290,14 +290,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.4.3"
-  flutter_screenutil:
-    dependency: transitive
-    description:
-      name: flutter_screenutil
-      sha256: "8239210dd68bee6b0577aa4a090890342d04a136ce1c81f98ee513fc0ce891de"
-      url: "https://pub.dev"
-    source: hosted
-    version: "5.9.3"
   flutter_secure_storage:
     dependency: transitive
     description:
