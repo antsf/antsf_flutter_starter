@@ -123,17 +123,8 @@ import 'package:flutter/material.dart';
 import 'core/di/providers.dart';
 import 'core/router/routes.dart';
 
-class FlavorApp extends StatelessWidget {
+class FlavorApp extends ConsumerWidget {
   const FlavorApp({super.key});
-
-  @override
-  Widget build(BuildContext context) => const ScreenUtilWrapper(
-    child: _ThemedApp(),
-  );
-}
-
-class _ThemedApp extends ConsumerWidget {
-  const _ThemedApp();
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
